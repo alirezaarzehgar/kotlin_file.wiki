@@ -256,7 +256,7 @@ fun main()
 if you want to getting all file contents,  you shod using `readAll()` method and register to one variable
 
 #### prototype : 
-``open fun readAll(): String
+`open fun readAll(): String`
 
 ## code example : 
 
